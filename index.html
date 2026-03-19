@@ -23,8 +23,108 @@
         }
     </style>
 </head>
-<body>
-    
+<body class="bg-slate-200">
+    <header class="container mx-auto py-7">
+        <h1 class="text-7xl text-green-600 font-semibold pb-5">Plant Tracker</h1>
+        <div class="grid grid-cols-3 gap-4">
+            <div class="bg-yellow-300 px-8 py-4 rounded-lg">
+                <h4 class="text-3xl">0</h4>
+                <h2 class="text-2xl">Total</h2>
+            </div>
+            <div class="bg-green-300 px-8 py-4 rounded-lg">
+                <h4 class="text-3xl">0</h4>
+                <h2 class="text-2xl">Thriving</h2>
+            </div>
+            <div class="bg-red-300 px-8 py-4 rounded-lg">
+                <h4 class="text-3xl">0</h4>
+                <h2 class="text-2xl">Struggling</h2>
+            </div>
+        </div>
+    </header>
 
+    <hr class="my-10">
+
+    <main class="container mx-auto">
+        <!-- buttons -->
+        <div class="flex gap-3 my-10">
+            <button class="btn btn-neutral">ALL</button>
+            <button class="btn">Thriving</button>
+            <button class="btn">Struggling</button>
+        </div>
+
+        <!-- Plants -->
+         <div class="flex flex-col gap-6">
+            <div class="border-2 rounded-xl p-8 bg-slate-100">
+                <div class="flex justify-between">
+                    <div>
+                        <h2 class="text-2xl font-medium mb-1">Plant 1</h2>
+                        <h5 class="mb-2">Latin Name</h5>
+                    </div>
+                    <div>
+                        <button class="bg-red-300 text-red-900 rounded-md px-2 py-1">Delet</button>
+                    </div>
+                </div>
+                <span class="border-1 bg-gray-400 px-2 py-1">Bright Indicate</span>
+                <span class="border-1 bg-gray-400 px-2 py-1">Weekly</span>
+                <h5 class="border mt-5 mb-3 w-[10%] text-center p-1">No Applicable</h5>
+                <p class="mb-4">New leaf unfurling by the east window</p>
+                <button class="border border-green-600 rounded-md text-green-600 px-4 py-2 mr-3">Thriving</button>
+                <button class="border border-red-500 rounded-md text-red-500 px-4 py-2">Struggling</button>
+            </div>
+            <div class="border-2 rounded-xl p-8 bg-slate-100">
+                <div class="flex justify-between">
+                    <div>
+                        <h2 class="text-2xl font-medium mb-1">Plant 2</h2>
+                        <h5 class="mb-2">Latin Name</h5>
+                    </div>
+                    <div>
+                        <button class="bg-red-300 text-red-900 rounded-md px-2 py-1">Delet</button>
+                    </div>
+                </div>
+                <span class="border-1 bg-gray-400 px-2 py-1">Bright Indicate</span>
+                <span class="border-1 bg-gray-400 px-2 py-1">Weekly</span>
+                <h5 class="border mt-5 mb-3 w-[10%] text-center p-1">No Applicable</h5>
+                <p class="mb-4">New leaf unfurling by the east window</p>
+                <button class="border border-green-600 rounded-md text-green-600 px-4 py-2 mr-3">Thriving</button>
+                <button class="border border-red-500 rounded-md text-red-500 px-4 py-2">Struggling</button>
+            </div>
+            <div class="border-2 rounded-xl p-8 bg-slate-100">
+                <div class="flex justify-between">
+                    <div>
+                        <h2 class="text-2xl font-medium mb-1">Plant 3</h2>
+                        <h5 class="mb-2">Latin Name</h5>
+                    </div>
+                    <div>
+                        <button class="bg-red-300 text-red-900 rounded-md px-2 py-1">Delet</button>
+                    </div>
+                </div>
+                <span class="border-1 bg-gray-400 px-2 py-1">Bright Indicate</span>
+                <span class="border-1 bg-gray-400 px-2 py-1">Weekly</span>
+                <h5 class="border mt-5 mb-3 w-[10%] text-center p-1">No Applicable</h5>
+                <p class="mb-4">New leaf unfurling by the east window</p>
+                <button class="border border-green-600 rounded-md text-green-600 px-4 py-2 mr-3">Thriving</button>
+                <button class="border border-red-500 rounded-md text-red-500 px-4 py-2">Struggling</button>
+            </div>
+            <div class="border-2 rounded-xl p-8 bg-slate-100">
+                <div class="flex justify-between">
+                    <div>
+                        <h2 class="text-2xl font-medium mb-1">Plant 4</h2>
+                        <h5 class="mb-2">Latin Name</h5>
+                    </div>
+                    <div>
+                        <button class="bg-red-300 text-red-900 rounded-md px-2 py-1">Delet</button>
+                    </div>
+                </div>
+                <span class="border-1 bg-gray-400 px-2 py-1">Bright Indicate</span>
+                <span class="border-1 bg-gray-400 px-2 py-1">Weekly</span>
+                <h5 class="border mt-5 mb-3 w-[10%] text-center p-1">No Applicable</h5>
+                <p class="mb-4">New leaf unfurling by the east window</p>
+                <button class="border border-green-600 rounded-md text-green-600 px-4 py-2 mr-3">Thriving</button>
+                <button class="border border-red-500 rounded-md text-red-500 px-4 py-2">Struggling</button>
+            </div>
+         </div>
+    </main>
+
+    
 </body>
 </html>
